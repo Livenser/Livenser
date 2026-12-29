@@ -1,26 +1,22 @@
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyD6Amkkh3WAdiguUiIp_AwCgjOco8Sftvig&s" width="100%" alt="Banner profil Livenser" />
+<img src="banner.svg" width="100%" alt="Livenser, web dan Python developer: Rust, Python, HTML, CSS, JavaScript" />
 
-# Halo, aku Livenser
-
-Aku ngoding web dan Python. Bahasa yang aku suka: Rust, Python, HTML, CSS,
-dan JavaScript.
-
-Sekarang lagi belajar machine learning dan cybersecurity.
+Aku ngoding web dan Python, dan lagi belajar machine learning serta cybersecurity.
 Oh ya, aku tim spasi, bukan tab wkwk.
 
-## Yang aku pakai
+## Proyek
 
-<img src="https://skillicons.dev/icons?i=rust,python,html,css,js,git,github,figma,bash,vscode,powershell" alt="Rust, Python, HTML, CSS, JavaScript, Git, GitHub, Figma, Bash, VS Code, PowerShell" />
+**[StreamingIndo](https://github.com/Livenser/StreamingIndonesia)**: aplikasi desktop Windows yang dibuat dengan Pake.
+
+## Alat
+
+Git, GitHub, Figma, Bash, VS Code, PowerShell
 
 ## Kontak
 
-Email: [asmercell2278@gmail.com](mailto:asmercell2278@gmail.com)
-
-[GitHub](https://github.com/Livenser) ·
+[Email](mailto:asmercell2278@gmail.com) ·
 [Discord](https://discord.gg/CcK8g2kgu2) ·
 [YouTube](https://www.youtube.com/@AruvuX) ·
 [Instagram](https://instagram.com/AruvuXZ) ·
 [Twitter](https://twitter.com/Bexfuyu) ·
-[Facebook](https://www.facebook.com/AruvuXZ)
-
-Kalau mau traktir: [Saweria](https://saweria.co/AruvuXZ)
+[Facebook](https://www.facebook.com/AruvuXZ) ·
+[Saweria](https://saweria.co/AruvuXZ)
