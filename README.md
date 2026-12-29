@@ -1,4 +1,4 @@
-# AruvuX
+# Livenser
 
 [Satu kalimat fokusmu, misalnya: Membangun skrip utilitas, otomasi kecil, dan antarmuka web.]
 
@@ -17,12 +17,11 @@
 
 ## Proyek Pilihan
 
-- **[NAMA-PROYEK-1]:** [satu baris masalah yang diselesaikan dan bahasa yang dipakai]. *(isi tautan repositori setelah siap)*
-- **[NAMA-PROYEK-2]:** [satu baris masalah yang diselesaikan dan bahasa yang dipakai]. *(isi tautan repositori setelah siap)*
+- 
 
 ## Sedang Dikerjakan
 
-- [Proyek atau eksperimen spesifik yang sedang kamu kerjakan, perbarui berkala]
+- 
 
 ## Terhubung
 
