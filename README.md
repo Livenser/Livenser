@@ -1,22 +1,31 @@
-<img src="banner.svg" width="100%" alt="Livenser, web dan Python developer: Rust, Python, HTML, CSS, JavaScript" />
+# AruvuX
 
-Aku ngoding web dan Python, dan lagi belajar machine learning serta cybersecurity.
-Oh ya, aku tim spasi, bukan tab wkwk.
+[Satu kalimat fokusmu, misalnya: Membangun skrip utilitas, otomasi kecil, dan antarmuka web.]
 
-## Proyek
+## Bahasa
 
-**[StreamingIndo](https://github.com/Livenser/StreamingIndonesia)**: aplikasi desktop Windows yang dibuat dengan Pake.
+**Sistem dan otomasi**
+<br>
+![Rust](https://img.shields.io/badge/Rust-24292F?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=white)
 
-## Alat
+**Web**
+<br>
+![HTML5](https://img.shields.io/badge/HTML5-24292F?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-24292F?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-24292F?style=flat-square&logo=javascript&logoColor=white)
 
-Git, GitHub, Figma, Bash, VS Code, PowerShell
+## Proyek Pilihan
 
-## Kontak
+- **[NAMA-PROYEK-1]:** [satu baris masalah yang diselesaikan dan bahasa yang dipakai]. *(isi tautan repositori setelah siap)*
+- **[NAMA-PROYEK-2]:** [satu baris masalah yang diselesaikan dan bahasa yang dipakai]. *(isi tautan repositori setelah siap)*
 
-[Email](mailto:asmercell2278@gmail.com) ·
-[Discord](https://discord.gg/CcK8g2kgu2) ·
-[YouTube](https://www.youtube.com/@AruvuX) ·
-[Instagram](https://instagram.com/AruvuXZ) ·
-[Twitter](https://twitter.com/Bexfuyu) ·
-[Facebook](https://www.facebook.com/AruvuXZ) ·
-[Saweria](https://saweria.co/AruvuXZ)
+## Sedang Dikerjakan
+
+- [Proyek atau eksperimen spesifik yang sedang kamu kerjakan, perbarui berkala]
+
+## Terhubung
+
+[Email](mailto:asmercell2278@gmail.com) · [Discord](https://discord.gg/CcK8g2kgu2) · [YouTube](https://www.youtube.com/@AruvuX) · [Instagram](https://instagram.com/AruvuXZ) · [X (Twitter)](https://twitter.com/Bexfuyu) · [Facebook](https://www.facebook.com/AruvuXZ)
+
+Dukungan karya: [Saweria](https://saweria.co/AruvuXZ)
