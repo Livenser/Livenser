@@ -1,9 +1,13 @@
-# Livenser
+<img src="buku-tamu.svg" width="800" height="220" alt="Buku Tamu Livenser: HTML, CSS, Java, Rust, Python">
 
-Saya menulis `HTML`, `CSS`, `Java`, `Rust`, dan `Python`, memakai `Zed` dan `VS Code`.
+Ini halaman depanku. Tekan **Follow**, lalu wajahmu ikut tercatat di buku tamu ini dalam beberapa jam.
 
-## Follower
+## Halaman tamu
 
 <!-- FOLLOWERS:START -->
-Daftar follower muncul setelah workflow pertama dijalankan.
+Daftar tamu muncul setelah workflow pertama dijalankan.
 <!-- FOLLOWERS:END -->
+
+## Di meja saya
+
+Saya menulis `HTML`, `CSS`, `Java`, `Rust`, dan `Python` memakai `Zed` dan `VS Code`.
