@@ -1,30 +1,50 @@
-# Livenser
+<h2> Hi there, I'm Ahmad <img src="./Assets/7.gif" width="50"></h2>
+<p><em>
+  Software Enginner at <a href="https://playproject.io/">PlayProject</a>
+    <img src="./Assets/9.gif" width="30">
+  </br>
+  Ex Blockchain Developer at <a href="https://gowhite.xyz/">White</a>
+    <img src="./Assets/11.gif" width="30">
+  </br>
+  Doing Bachelor of Computer Science at <a href="https://uog.edu.pk/">University of Gujrat</a>
+    <img src="./Assets/8.gif" width="30">
+</em></p>
 
-[Satu kalimat fokusmu, misalnya: Membangun skrip utilitas, otomasi kecil, dan antarmuka web.]
+![GitHub followers](https://img.shields.io/github/followers/ddroid)
 
-## Bahasa
+<img align='right' src="./Assets/3.gif" width="320">
 
-**Sistem dan otomasi**
-<br>
-![Rust](https://img.shields.io/badge/Rust-24292F?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=white)
+### A little more about me...<img src="./Assets/1.gif" width="60">
 
-**Web**
-<br>
-![HTML5](https://img.shields.io/badge/HTML5-24292F?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-24292F?style=flat-square&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-24292F?style=flat-square&logo=javascript&logoColor=white)
+```javascript
+const ahmad = {
+  pronouns: "he" | "him",
+  code: [Typescript, Rust, C, Elixir, Javascript, Go],
+  tools: [React, Redux, Node/Bun, GTK/Rust, Docker],
+  system: [Linux, CachyOS, GNOME, Wayland, Vicinae],
+  challenge: "I am doing the #100DaysOfCode on C"
+}
+```
 
-## Proyek Pilihan
+<img src="./Assets/5.gif" width="60"> <em><b>I love connecting with different people,</b> so if you want to say <b>hi</b>, I'd be happy to meet you!</em>
 
-- 
+[Website](http://ddroid.dev/), [Reddit](https://www.reddit.com/user/Ahmad-Munir), [Discord](https://discord.com/users/1085441777886040064), [LinkedIn](https://www.linkedin.com/in/ddroid/), [Twitter](https://x.com/ddroid_dev), <a rel="me" href="https://fosstodon.org/@ddroid">Mastodon</a>, [Bluesky](https://bsky.app/profile/devdroid.bsky.social)
+<details>
 
-## Sedang Dikerjakan
+<summary>ASCII Art</summary>
 
-- 
-
-## Terhubung
-
-[Email](mailto:asmercell2278@gmail.com) · [Discord](https://discord.gg/CcK8g2kgu2) · [YouTube](https://www.youtube.com/@AruvuX) · [Instagram](https://instagram.com/AruvuXZ) · [X (Twitter)](https://twitter.com/Bexfuyu) · [Facebook](https://www.facebook.com/AruvuXZ)
-
-Dukungan karya: [Saweria](https://saweria.co/AruvuXZ)
+```
+      ,---,      ,---,                     ,--,         ,---, 
+    ,---.'|    ,---.'|  __  ,-.   ,---.  ,--.'|       ,---.'| 
+    |   | :    |   | :,' ,'/ /|  '   ,'\ |  |,        |   | : 
+    |   | |    |   | |'  | |' | /   /   |`--'_        |   | | 
+  ,--.__| |  ,--.__| ||  |   ,'.   ; ,. :,' ,'|     ,--.__| | 
+ /   ,'   | /   ,'   |'  :  /  '   | |: :'  | |    /   ,'   | 
+.   '  /  |.   '  /  ||  | '   '   | .; :|  | :   .   '  /  | 
+'   ; |:  |'   ; |:  |;  : |   |   :    |'  : |__ '   ; |:  | 
+|   | '/  '|   | '/  '|  , ;    \   \  / |  | '.'||   | '/  ' 
+|   :    :||   :    :| ---'      `----'  ;  :    ;|   :    :| 
+ \   \  /   \   \  /                     |  ,   /  \   \  /   
+  `----'     `----'                       ---`-'    `----'    
+```
+</details>
