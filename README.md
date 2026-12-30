@@ -2,8 +2,9 @@
 
 ## Halaman tamu
 
-<!-- FOLLOWERS:START -->
+Mampir? Tinggalkan jejak dengan follow. Namamu akan tercatat di sini dalam beberapa jam.
 
+<!-- FOLLOWERS:START -->
 <!-- FOLLOWERS:END -->
 
 ## Di meja saya
