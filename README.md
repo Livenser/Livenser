@@ -5,6 +5,11 @@
 Mampir? Tinggalkan jejak dengan follow. Namamu akan tercatat di sini dalam beberapa jam.
 
 <!-- FOLLOWERS:START -->
+[1 tamu tercatat](https://github.com/livenser?tab=followers)
+
+<p>
+<a href="https://github.com/fyodor22" title="fyodor22"><img src="https://avatars.githubusercontent.com/u/205936201?v=4&s=100" width="50" height="50" alt="fyodor22"></a>
+</p>
 <!-- FOLLOWERS:END -->
 
 ## Di meja saya
